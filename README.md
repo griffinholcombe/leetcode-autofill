@@ -20,10 +20,20 @@ the way VS Code or IntelliJ would.
 
 ## Install
 
+### Chrome
+
 Add **LeetCode Autocomplete** to Chrome from the Chrome Web Store. That's it: open any LeetCode problem and start
 typing. There is nothing to configure.
 
-> Chrome Web Store listing coming soon. Until then, see [Install from source](#install-from-source).
+> Chrome Web Store listing coming soon. Until then, see [Install from source](#install-chrome-from-source).
+
+### Safari (macOS)
+
+Safari needs a small signed wrapper app, so the repository includes an Xcode project that packages the same
+extension code. It supports macOS 11 or later and Safari 14 or later.
+
+See **[SAFARI_SETUP.md](SAFARI_SETUP.md)** for building, enabling the extension, and installing it permanently
+in `/Applications`.
 
 ## What it does
 
@@ -80,7 +90,7 @@ The popup also shows whether autocomplete is active on the current tab and which
 
 Full details are in [PRIVACY.md](PRIVACY.md).
 
-## Install from source
+## Install Chrome from source
 
 1. Download this repository (green **Code** button → **Download ZIP**) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
@@ -90,29 +100,39 @@ Full details are in [PRIVACY.md](PRIVACY.md).
 If suggestions don't appear, open DevTools on the problem page and look for
 `[LeetCode Autocomplete] enabled` in the console.
 
+For Safari, follow [SAFARI_SETUP.md](SAFARI_SETUP.md). Safari cannot load the `extension` folder directly;
+the included Xcode wrapper app packages it, and the shared files stay in `extension/`.
+
 ## Development
 
 ```
-extension/          the extension itself (this folder is what gets published)
+extension/          the extension itself (this folder is what gets published to Chrome)
   manifest.json
   core.js           word lists, type tables and type inference (no browser APIs, unit-testable)
   inject.js         connects core.js to LeetCode's Monaco editor
   bridge.js         passes your switches from extension storage to the page
   popup.*           the toolbar popup
-tests/              Node tests for completions and security
+safari/             Safari wrapper app and Manifest V2 manifest (references extension/, no copies)
+tests/              Node tests for completions, security and the Safari build
 scripts/package.sh  builds the zip to upload to the Chrome Web Store
 docs/               Chrome Web Store submission notes
+SAFARI_SETUP.md     build and install instructions for Safari on macOS
 ```
 
 Requirements: Node 18 or newer, for the tests only. The extension has no dependencies and no build step.
+Building the Safari wrapper additionally requires Xcode 15 or newer and an Apple ID for signing; see
+[SAFARI_SETUP.md](SAFARI_SETUP.md).
 
 ```bash
-npm test                  # run completion and security tests
+npm test                  # run completion, security and Safari build checks
+npm run safari:open       # open the Safari Xcode project
+npm run safari:build      # compile the Safari wrapper without signing (verification only)
 bash scripts/package.sh   # create dist/leetcode-autocomplete-<version>.zip
 ```
 
 To add a word, method or type, edit the tables at the top of `extension/core.js`, add a test case in
-`tests/completion.test.js`, then reload the extension in `chrome://extensions`.
+`tests/completion.test.js`, then reload the extension in `chrome://extensions`. For Safari, rebuild the
+wrapper app so Xcode copies the changed files into it.
 
 ## License
 
