@@ -413,7 +413,9 @@
   // Small parsing helpers
   // =====================================================================
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const nameRe = (name) => (name.includes('.') ? '\\b' : '(?<![\\w$.])') + esc(name) + '(?![\\w$])';
+  // No lookbehind here: Safari before 16.4 cannot parse one. Every caller already anchors the name
+  // to the start of a line, a keyword, or punctuation.
+  const nameRe = (name) => (name.includes('.') ? '\\b' : '') + esc(name) + '(?![\\w$])';
 
   function splitTop(s) {
     const out = []; let d = 0, cur = '';
@@ -654,10 +656,13 @@
 
   function findCLike(text, name) {
     const out = [];
-    const re = new RegExp('(?<![\\w$.>])' + esc(name) + '(?![\\w$])', 'g');
+    // Same rule as a lookbehind (which older Safari can't parse): the name must follow a
+    // non-identifier character. The check happens after matching instead.
+    const re = new RegExp(esc(name) + '(?![\\w$])', 'g');
     let m;
     while ((m = re.exec(text))) {
       const p = m.index;
+      if (p > 0 && /[\w$.>]/.test(text[p - 1])) continue;
       const after = text.slice(p + name.length);
       if (!/^\s*(?:[;,=(){}[:)]|$)/.test(after)) continue;
       let k = p;

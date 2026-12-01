@@ -4,8 +4,10 @@
   "private": true,
   "description": "Classic IDE-style autocomplete for the LeetCode code editor. No AI, no data collection.",
   "scripts": {
-    "test": "node tests/manifest.test.js && node tests/completion.test.js && node tests/security.test.js",
-    "package": "bash scripts/package.sh"
+    "test": "node tests/manifest.test.js && node tests/safari.test.js && node tests/completion.test.js && node tests/security.test.js",
+    "package": "bash scripts/package.sh",
+    "safari:open": "open safari/LeetCodeAutocomplete/LeetCodeAutocomplete.xcodeproj",
+    "safari:build": "xcodebuild -project safari/LeetCodeAutocomplete/LeetCodeAutocomplete.xcodeproj -scheme LeetCodeAutocomplete -configuration Release -derivedDataPath safari/build CODE_SIGNING_ALLOWED=NO build"
   },
   "license": "MIT"
 }

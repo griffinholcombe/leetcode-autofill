@@ -1,0 +1,631 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BCDAA8B330BF580700D25B95 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCDAA8B230BF580700D25B95 /* AppDelegate.swift */; };
+		BCDAA8B730BF580700D25B95 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8B530BF580700D25B95 /* Main.html */; };
+		BCDAA8B930BF580700D25B95 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8B830BF580700D25B95 /* Icon.png */; };
+		BCDAA8BB30BF580700D25B95 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8BA30BF580700D25B95 /* Style.css */; };
+		BCDAA8BD30BF580700D25B95 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8BC30BF580700D25B95 /* Script.js */; };
+		BCDAA8BF30BF580700D25B95 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCDAA8BE30BF580700D25B95 /* ViewController.swift */; };
+		BCDAA8C230BF580700D25B95 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8C030BF580700D25B95 /* Main.storyboard */; };
+		BCDAA8C430BF580900D25B95 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8C330BF580900D25B95 /* Assets.xcassets */; };
+		BCDAA8CB30BF580900D25B95 /* LeetCodeAutocomplete Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BCDAA8CA30BF580900D25B95 /* LeetCodeAutocomplete Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BCDAA8D030BF580900D25B95 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCDAA8CF30BF580900D25B95 /* SafariWebExtensionHandler.swift */; };
+		BCDAA8E630BF580900D25B95 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8DC30BF580900D25B95 /* popup.js */; };
+		BCDAA8E730BF580900D25B95 /* core.js in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8DD30BF580900D25B95 /* core.js */; };
+		BCDAA8E830BF580900D25B95 /* bridge.js in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8DE30BF580900D25B95 /* bridge.js */; };
+		BCDAA8E930BF580900D25B95 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8DF30BF580900D25B95 /* popup.html */; };
+		BCDAA8EA30BF580900D25B95 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8E030BF580900D25B95 /* icons */; };
+		BCDAA8EB30BF580900D25B95 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8E130BF580900D25B95 /* manifest.json */; };
+		BCDAA8EC30BF580900D25B95 /* inject.js in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8E230BF580900D25B95 /* inject.js */; };
+		BCDAA8ED30BF580900D25B95 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8E330BF580900D25B95 /* popup.css */; };
+		BCDAA8EE30BF580900D25B95 /* page-inject.js in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8E430BF580900D25B95 /* page-inject.js */; };
+		BCDAA8EF30BF580900D25B95 /* defaults.js in Resources */ = {isa = PBXBuildFile; fileRef = BCDAA8E530BF580900D25B95 /* defaults.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BCDAA8CC30BF580900D25B95 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BCDAA8A730BF580700D25B95 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BCDAA8C930BF580900D25B95;
+			remoteInfo = "LeetCodeAutocomplete Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BCDAA8D730BF580900D25B95 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BCDAA8CB30BF580900D25B95 /* LeetCodeAutocomplete Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BCDAA8AF30BF580700D25B95 /* LeetCodeAutocomplete.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LeetCodeAutocomplete.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCDAA8B230BF580700D25B95 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BCDAA8B630BF580700D25B95 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		BCDAA8B830BF580700D25B95 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		BCDAA8BA30BF580700D25B95 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		BCDAA8BC30BF580700D25B95 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		BCDAA8BE30BF580700D25B95 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		BCDAA8C130BF580700D25B95 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		BCDAA8C330BF580900D25B95 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BCDAA8C530BF580900D25B95 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BCDAA8CA30BF580900D25B95 /* LeetCodeAutocomplete Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "LeetCodeAutocomplete Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCDAA8CF30BF580900D25B95 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		BCDAA8D130BF580900D25B95 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BCDAA8DC30BF580900D25B95 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = "../../../extension/popup.js"; sourceTree = "<group>"; };
+		BCDAA8DD30BF580900D25B95 /* core.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = core.js; path = "../../../extension/core.js"; sourceTree = "<group>"; };
+		BCDAA8DE30BF580900D25B95 /* bridge.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = bridge.js; path = "../../../extension/bridge.js"; sourceTree = "<group>"; };
+		BCDAA8DF30BF580900D25B95 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = "../../../extension/popup.html"; sourceTree = "<group>"; };
+		BCDAA8E030BF580900D25B95 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = "../../../extension/icons"; sourceTree = "<group>"; };
+		BCDAA8E130BF580900D25B95 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = "../../manifest.json"; sourceTree = "<group>"; };
+		BCDAA8E230BF580900D25B95 /* inject.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = inject.js; path = "../../../extension/inject.js"; sourceTree = "<group>"; };
+		BCDAA8E330BF580900D25B95 /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = popup.css; path = "../../../extension/popup.css"; sourceTree = "<group>"; };
+		BCDAA8E430BF580900D25B95 /* page-inject.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = "page-inject.js"; path = "../../page-inject.js"; sourceTree = "<group>"; };
+		BCDAA8E530BF580900D25B95 /* defaults.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = defaults.js; path = "../../../extension/defaults.js"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BCDAA8AC30BF580700D25B95 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCDAA8C730BF580900D25B95 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BCDAA8A630BF580700D25B95 = {
+			isa = PBXGroup;
+			children = (
+				BCDAA8B130BF580700D25B95 /* LeetCodeAutocomplete */,
+				BCDAA8CE30BF580900D25B95 /* LeetCodeAutocomplete Extension */,
+				BCDAA8B030BF580700D25B95 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BCDAA8B030BF580700D25B95 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BCDAA8AF30BF580700D25B95 /* LeetCodeAutocomplete.app */,
+				BCDAA8CA30BF580900D25B95 /* LeetCodeAutocomplete Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BCDAA8B130BF580700D25B95 /* LeetCodeAutocomplete */ = {
+			isa = PBXGroup;
+			children = (
+				BCDAA8B230BF580700D25B95 /* AppDelegate.swift */,
+				BCDAA8BE30BF580700D25B95 /* ViewController.swift */,
+				BCDAA8C030BF580700D25B95 /* Main.storyboard */,
+				BCDAA8C330BF580900D25B95 /* Assets.xcassets */,
+				BCDAA8C530BF580900D25B95 /* Info.plist */,
+				BCDAA8B430BF580700D25B95 /* Resources */,
+			);
+			path = LeetCodeAutocomplete;
+			sourceTree = "<group>";
+		};
+		BCDAA8B430BF580700D25B95 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BCDAA8B530BF580700D25B95 /* Main.html */,
+				BCDAA8B830BF580700D25B95 /* Icon.png */,
+				BCDAA8BA30BF580700D25B95 /* Style.css */,
+				BCDAA8BC30BF580700D25B95 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BCDAA8CE30BF580900D25B95 /* LeetCodeAutocomplete Extension */ = {
+			isa = PBXGroup;
+			children = (
+				BCDAA8DB30BF580900D25B95 /* Resources */,
+				BCDAA8CF30BF580900D25B95 /* SafariWebExtensionHandler.swift */,
+				BCDAA8D130BF580900D25B95 /* Info.plist */,
+			);
+			path = "LeetCodeAutocomplete Extension";
+			sourceTree = "<group>";
+		};
+		BCDAA8DB30BF580900D25B95 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BCDAA8DC30BF580900D25B95 /* popup.js */,
+				BCDAA8DD30BF580900D25B95 /* core.js */,
+				BCDAA8DE30BF580900D25B95 /* bridge.js */,
+				BCDAA8DF30BF580900D25B95 /* popup.html */,
+				BCDAA8E030BF580900D25B95 /* icons */,
+				BCDAA8E130BF580900D25B95 /* manifest.json */,
+				BCDAA8E230BF580900D25B95 /* inject.js */,
+				BCDAA8E330BF580900D25B95 /* popup.css */,
+				BCDAA8E430BF580900D25B95 /* page-inject.js */,
+				BCDAA8E530BF580900D25B95 /* defaults.js */,
+			);
+			name = Resources;
+			path = "LeetCodeAutocomplete Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BCDAA8AE30BF580700D25B95 /* LeetCodeAutocomplete */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCDAA8D830BF580900D25B95 /* Build configuration list for PBXNativeTarget "LeetCodeAutocomplete" */;
+			buildPhases = (
+				BCDAA8AB30BF580700D25B95 /* Sources */,
+				BCDAA8AC30BF580700D25B95 /* Frameworks */,
+				BCDAA8AD30BF580700D25B95 /* Resources */,
+				BCDAA8D730BF580900D25B95 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BCDAA8CD30BF580900D25B95 /* PBXTargetDependency */,
+			);
+			name = LeetCodeAutocomplete;
+			packageProductDependencies = (
+			);
+			productName = LeetCodeAutocomplete;
+			productReference = BCDAA8AF30BF580700D25B95 /* LeetCodeAutocomplete.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BCDAA8C930BF580900D25B95 /* LeetCodeAutocomplete Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCDAA8D430BF580900D25B95 /* Build configuration list for PBXNativeTarget "LeetCodeAutocomplete Extension" */;
+			buildPhases = (
+				BCDAA8C630BF580900D25B95 /* Sources */,
+				BCDAA8C730BF580900D25B95 /* Frameworks */,
+				BCDAA8C830BF580900D25B95 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "LeetCodeAutocomplete Extension";
+			packageProductDependencies = (
+			);
+			productName = "LeetCodeAutocomplete Extension";
+			productReference = BCDAA8CA30BF580900D25B95 /* LeetCodeAutocomplete Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BCDAA8A730BF580700D25B95 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					BCDAA8AE30BF580700D25B95 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					BCDAA8C930BF580900D25B95 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = BCDAA8AA30BF580700D25B95 /* Build configuration list for PBXProject "LeetCodeAutocomplete" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BCDAA8A630BF580700D25B95;
+			minimizedProjectReferenceProxies = 1;
+			compatibilityVersion = "Xcode 14.0";
+			productRefGroup = BCDAA8B030BF580700D25B95 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BCDAA8AE30BF580700D25B95 /* LeetCodeAutocomplete */,
+				BCDAA8C930BF580900D25B95 /* LeetCodeAutocomplete Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BCDAA8AD30BF580700D25B95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCDAA8B930BF580700D25B95 /* Icon.png in Resources */,
+				BCDAA8C230BF580700D25B95 /* Main.storyboard in Resources */,
+				BCDAA8BD30BF580700D25B95 /* Script.js in Resources */,
+				BCDAA8B730BF580700D25B95 /* Main.html in Resources */,
+				BCDAA8C430BF580900D25B95 /* Assets.xcassets in Resources */,
+				BCDAA8BB30BF580700D25B95 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCDAA8C830BF580900D25B95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCDAA8E630BF580900D25B95 /* popup.js in Resources */,
+				BCDAA8E930BF580900D25B95 /* popup.html in Resources */,
+				BCDAA8EF30BF580900D25B95 /* defaults.js in Resources */,
+				BCDAA8EE30BF580900D25B95 /* page-inject.js in Resources */,
+				BCDAA8E730BF580900D25B95 /* core.js in Resources */,
+				BCDAA8EC30BF580900D25B95 /* inject.js in Resources */,
+				BCDAA8ED30BF580900D25B95 /* popup.css in Resources */,
+				BCDAA8EA30BF580900D25B95 /* icons in Resources */,
+				BCDAA8EB30BF580900D25B95 /* manifest.json in Resources */,
+				BCDAA8E830BF580900D25B95 /* bridge.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BCDAA8AB30BF580700D25B95 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCDAA8BF30BF580700D25B95 /* ViewController.swift in Sources */,
+				BCDAA8B330BF580700D25B95 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCDAA8C630BF580900D25B95 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCDAA8D030BF580900D25B95 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BCDAA8CD30BF580900D25B95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BCDAA8C930BF580900D25B95 /* LeetCodeAutocomplete Extension */;
+			targetProxy = BCDAA8CC30BF580900D25B95 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		BCDAA8B530BF580700D25B95 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BCDAA8B630BF580700D25B95 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		BCDAA8C030BF580700D25B95 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BCDAA8C130BF580700D25B95 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		BCDAA8D230BF580900D25B95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BCDAA8D330BF580900D25B95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BCDAA8D530BF580900D25B95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "LeetCodeAutocomplete Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "LeetCode Autocomplete";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 1.1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leetcodeautocomplete.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BCDAA8D630BF580900D25B95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "LeetCodeAutocomplete Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "LeetCode Autocomplete";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 1.1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leetcodeautocomplete.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BCDAA8D930BF580900D25B95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LeetCodeAutocomplete/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "LeetCode Autocomplete";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leetcodeautocomplete;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BCDAA8DA30BF580900D25B95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LeetCodeAutocomplete/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "LeetCode Autocomplete";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leetcodeautocomplete;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BCDAA8AA30BF580700D25B95 /* Build configuration list for PBXProject "LeetCodeAutocomplete" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCDAA8D230BF580900D25B95 /* Debug */,
+				BCDAA8D330BF580900D25B95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCDAA8D430BF580900D25B95 /* Build configuration list for PBXNativeTarget "LeetCodeAutocomplete Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCDAA8D530BF580900D25B95 /* Debug */,
+				BCDAA8D630BF580900D25B95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCDAA8D830BF580900D25B95 /* Build configuration list for PBXNativeTarget "LeetCodeAutocomplete" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCDAA8D930BF580900D25B95 /* Debug */,
+				BCDAA8DA30BF580900D25B95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BCDAA8A730BF580700D25B95 /* Project object */;
+}
